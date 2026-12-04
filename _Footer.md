@@ -1,0 +1,1 @@
+[skqe-papyrus-tools](https://github.com/cecell/skqe-papyrus-tools) · GPL-3.0 · [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/198554) · [Releases](https://github.com/cecell/skqe-papyrus-tools/releases) · [Issues](https://github.com/cecell/skqe-papyrus-tools/issues)
