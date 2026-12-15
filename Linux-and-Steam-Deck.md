@@ -5,23 +5,23 @@ output as the Windows version.
 
 ## Requirements
 
-- x86-64 Linux with **glibc 2.38 or newer**. Check with `ldd --version`. Ubuntu 24.04, Arch and other
+- x86-64 or ARM64 (aarch64) Linux with **glibc 2.38 or newer**. Check with `ldd --version`. Ubuntu 24.04, Arch and other
   current distributions have it.
 - Nothing else: the C++ runtime is built into the binary.
 
-It is built and tested on Ubuntu 24.04 and run on Arch. **It has not been tried on a Steam Deck
+It is built and tested on Ubuntu 24.04, on both processors; the x86-64 build has also been run on Arch. **It has not been tried on a Steam Deck
 yet.** SteamOS is Arch-based, but follows Arch with a delay; if your SteamOS has glibc 2.38 or newer,
 it should run in desktop mode. Reports are welcome.
 
 ## Install
 
 ```bash
-tar xzf pex-<version>-linux-x64.tar.gz
+unzip pex-<version>-linux-x64.zip        # ARM64: pex-<version>-linux-arm64.zip
 cd pex-<version>-linux-x64
 ./pex help
 ```
 
-Copy `pex` into a folder on your `PATH` (for example `~/.local/bin`) to run it from anywhere.
+GitHub also has each as a `.tar.gz` with the same files. Copy `pex` into a folder on your `PATH` (for example `~/.local/bin`) to run it from anywhere.
 
 ## Where pex finds the game
 

@@ -10,6 +10,7 @@ installed game:
 
 - **Windows:** Bethesda's and Steam's registry entries for Skyrim Special Edition, else GOG's.
 - **Linux:** Steam's libraries and app 489830's manifest (see [[Linux and Steam Deck]]).
+- **macOS:** the game has no macOS version, so pex won't find it: give the folder (see [[macOS]]).
 
 The message lists where it looked. Fix it by giving the Data folder yourself, as the first argument
 (or `--data` for `audit --fills`):
@@ -26,7 +27,8 @@ The load order decides which copy of a script wins, so pex won't guess. It reads
 where the game keeps it:
 
 - Windows: `%LOCALAPPDATA%\Skyrim Special Edition\plugins.txt` (`Skyrim Special Edition GOG` for GOG);
-- Linux: inside the game's Proton prefix.
+- Linux: inside the game's Proton prefix;
+- macOS: inside the Wine bottle the game runs in; always give it with `--load-order`.
 
 Has the game (or your mod manager) been run once on this account? If your manager keeps a
 `plugins.txt` elsewhere (MO2 profiles do), give it: `--load-order "<path>\plugins.txt"`.
@@ -59,6 +61,11 @@ the instruction level.
 
 See [[Releases and Verification]]: check the hash against the release notes, look at the VirusTotal
 report, and report a false positive to the vendor.
+
+## macOS won't open pex
+
+"Apple could not verify" or a similar message: pex isn't signed by Apple. Allow it once as described on
+[[macOS]].
 
 ## Linux: "version `GLIBC_2.38' not found"
 

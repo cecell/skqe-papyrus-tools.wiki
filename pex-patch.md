@@ -47,7 +47,8 @@ a plugin's FormIDs (for example to make it an ESL): see [[ESL Compaction Workflo
                                the registry, Steam's install, else GOG's, and
                                plugins.txt in %LOCALAPPDATA%\Skyrim Special Edition,
                                or that name plus GOG; on Linux, through Steam's
-                               libraries and the game's Proton prefix. If either
+                               libraries and the game's Proton prefix; on macOS,
+                               give <Data> and --load-order. If either
                                cannot be found it refuses and says why. Changes nothing in Data. For each script the game
                                would load, the one winning copy gets the changes
                                and is written to <folder>\scripts\, to package

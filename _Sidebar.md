@@ -5,6 +5,7 @@
 - [[Getting Started]]
 - [[Command Line Basics]]
 - [[Linux and Steam Deck]]
+- [[macOS]]
 
 **Commands** ([[all|Command-Reference]])
 - [[decompile|pex-decompile]]

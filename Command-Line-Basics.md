@@ -48,7 +48,7 @@ Scripts and batch files can rely on these.
 
 Commands that need the load order (`winners`, `patch --out`, `audit --fills`, `refs` with options but
 no input) find the installed game by themselves: through the registry and `%LOCALAPPDATA%` on
-Windows, through Steam's libraries and the Proton prefix on Linux. You can always point them at a
+Windows, through Steam's libraries and the Proton prefix on Linux. On [[macOS]] you give them. You can always point them at a
 Data folder and a `plugins.txt` instead:
 `pex winners "D:\Games\Skyrim\Data" --load-order "D:\path\to\plugins.txt"`.
 If pex cannot find the game, it says where it looked: see [[Troubleshooting]].
@@ -57,4 +57,4 @@ If pex cannot find the game, it says where it looked: see [[Troubleshooting]].
 
 Skyrim's file names are case-insensitive. pex matches them in any case on every system, so
 `Scripts\MyScript.pex`, `scripts\myscript.PEX` and the archive and plugin names in `plugins.txt` and
-the INIs all work on Linux too.
+the INIs all work on Linux and macOS too.

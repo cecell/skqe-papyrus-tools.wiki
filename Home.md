@@ -1,7 +1,7 @@
 # skqe Papyrus Tools
 
 **pex** reads, decompiles, compiles, checks and patches Skyrim's compiled Papyrus scripts (`.pex`),
-on Windows and Linux, with no Creation Kit. It works on single scripts, folders, and straight out of
+on Windows, Linux and macOS, with no Creation Kit. It works on single scripts, folders, and straight out of
 `.bsa` archives. Behind it is a C++17 library you can build into your own tools.
 
 Free and open source (GPL-3.0). Download from
@@ -24,7 +24,7 @@ Free and open source (GPL-3.0). Download from
 
 ## Start here
 
-- [[Installation]]: Windows and Linux, and how to check a download.
+- [[Installation]]: Windows, Linux and macOS, and how to check a download.
 - [[Getting Started]]: the first commands, step by step.
 - [[Command Line Basics]]: inputs, options every command takes, exit codes.
 - [[Command Reference]]: every command, with its full help and examples.
@@ -40,6 +40,7 @@ that compiler can build. Details: [[Quality and Measurements]].
 ## More
 
 - [[Linux and Steam Deck]]
+- [[macOS]]
 - [[Troubleshooting]]
 - [[Releases and Verification]]
 - [[Building from Source]]

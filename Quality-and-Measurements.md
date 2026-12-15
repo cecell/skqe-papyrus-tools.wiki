@@ -57,11 +57,17 @@ rules found 8 real mistakes in Bethesda's own scripts, all confirmed in the sour
 `ElseIf`s in the Companions' reward code, an always-true angle test in `SlowdownStrikeScript`, and
 code after a `Return` in four scripts.
 
-## Linux and Windows agree
+## Every platform agrees
 
 On the same game data the Linux and Windows builds give identical output for `decompile` (all
 14,026 vanilla scripts), `info`, `audit`, `audit --fills` (about 2,800 plugins), `winners` (about
 70,000 scripts), `refs`, `deps`, `closure`, `check --rewrite` and `help`.
+
+For 0.98 the Windows, Linux x64, Linux ARM64 and macOS builds were compared over 18,386 scripts (the
+vanilla ones, 80 mods' archives and 3,221 loose scripts): `info`, `audit`, `audit --fills`, `winners`,
+`refs`, `deps`, `patch --out`, the `asm` and `json` listings, the decompiled sources, and 14,300 sources
+compiled with `pex compile`. Results were the same on all four, apart from times and paths, and one
+source that two scripts in one archive both claim to be (`decompile` keeps either).
 
 ## Speed
 

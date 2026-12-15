@@ -24,7 +24,7 @@ ctest --test-dir build --output-on-failure
 
 ## Linux
 
-The release build uses Ubuntu 24.04's gcc 13:
+The release builds use Ubuntu 24.04's gcc 13, on x86-64 and on ARM64:
 
 ```bash
 sudo apt install build-essential cmake ninja-build git
@@ -35,6 +35,20 @@ ctest --test-dir build --output-on-failure
 
 The `pex` binary links its C++ runtime statically, so it runs on any distribution with the same or a
 newer glibc. CI checks that it needs nothing beyond the C library.
+
+## macOS
+
+Apple silicon, with Apple clang from the Command Line Tools (`xcode-select --install`), and CMake and
+Ninja from [Homebrew](https://brew.sh) (`brew install cmake ninja`):
+
+```bash
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_DEPLOYMENT_TARGET=14.0
+cmake --build build
+ctest --test-dir build --output-on-failure
+```
+
+The deployment target makes the binary run on macOS 14 or newer; without it, it needs the version it
+was built on. Only the system's own libraries are linked. An Intel Mac is not tested.
 
 ## Options
 
@@ -50,7 +64,7 @@ newer glibc. CI checks that it needs nothing beyond the C library.
 
 The unit tests build synthetic scripts (valid and damaged) and check the reader, writer, assembler,
 compiler, decompiler, analyses, audit rules, archive patching, journals and undo. They need no game
-data and run in CI on Windows and Ubuntu for every push.
+data and run in CI on Windows, Ubuntu (x86-64 and ARM64) and macOS for every push.
 
 The corpus checks need the game: see [[pex check|pex-check]] and [[Quality and Measurements]].
 
@@ -60,7 +74,7 @@ The corpus checks need the game: see [[pex check|pex-check]] and [[Quality and M
 include/papyrus/   the public headers (model, comparison, assembler, compiler, decompiler, analyses, audit)
 src/               reader, writer, JSON, assembly, comparison, analyses, audit rules,
                    decompile/ (lift, structure, source writer), compile/ (lexer, parser, lowering, codegen)
-tools/             the pex command line: archive patching and undo, --out folders and the load
+tools/             the pex command line and its operating system calls (platform*): archive patching and undo, --out folders and the load
                    order, inputs, the round-trip harness
 tests/             unit tests, fuzz target
 ```

@@ -1,6 +1,6 @@
 # Getting Started
 
-These examples use Windows paths; on Linux use `./pex` and forward slashes. `Data` stands for your
+These examples use Windows paths; on Linux and macOS use `./pex` and forward slashes. `Data` stands for your
 game's Data folder, for example
 `"C:\Program Files (x86)\Steam\steamapps\common\Skyrim Special Edition\Data"`; put quotes around
 paths with spaces.

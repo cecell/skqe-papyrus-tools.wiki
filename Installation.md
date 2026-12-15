@@ -20,13 +20,25 @@ overwriting it. Dragging a `.pex` onto `pex.exe` does the same.
 
 ## Linux
 
-1. Download `pex-<version>-linux-x64.tar.gz` from the same places.
-2. Unpack it: `tar xzf pex-<version>-linux-x64.tar.gz`
+1. Download `pex-<version>-linux-x64.zip` from the same places, or `pex-<version>-linux-arm64.zip`
+   for an ARM64 (aarch64) machine. GitHub also has each as a `.tar.gz`.
+2. Unpack it: `unzip pex-<version>-linux-x64.zip`
 3. Run it from a terminal: `./pex-<version>-linux-x64/pex help`
 
 It is one file with its C++ runtime built in and needs only the system C library, glibc 2.38 or
 newer (`ldd --version` shows yours; Ubuntu 24.04 and Arch have it). More, including how it finds a
 Proton install of the game: [[Linux and Steam Deck]].
+
+## macOS
+
+For Apple silicon and macOS 14 or newer:
+
+1. Download `pex-<version>-macos-arm64.zip` from the same places.
+2. Unpack it, then allow it once in Terminal, because it isn't signed by Apple:
+   `xattr -dr com.apple.quarantine pex-<version>-macos-arm64`
+3. Run it: `./pex-<version>-macos-arm64/pex help`
+
+The other way to allow it, and what is different on a Mac: [[macOS]].
 
 ## Check your download
 
